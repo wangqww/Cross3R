@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cross3r"
+version = "1.0.0"
+description = "Cross3R: feedforward 3D reconstruction from satellite, drone and ground images"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "BSD-3-Clause; some files keep their own (non-commercial) licences, see THIRD_PARTY_NOTICES.md; the weights are CC BY-NC 4.0, see MODEL_LICENSE.md" }
+dependencies = [
+    "torch>=2.2",
+    "numpy>=1.23",
+    "pillow>=9.1",
+    "scipy>=1.9",
+    "safetensors>=0.4",
+    "transformers>=4.40,<5",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://wangqww.github.io/Cross3R-page/"
+Repository = "https://github.com/wangqww/Cross3R"
+Paper = "https://arxiv.org/abs/2605.07978"
+
+[tool.setuptools.packages.find]
+include = ["cross3r*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

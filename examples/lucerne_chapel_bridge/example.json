@@ -1,0 +1,23 @@
+{
+  "name": "lucerne_chapel_bridge",
+  "place": "Chapel Bridge (Kapellbruecke) and Water Tower, Lucerne, Switzerland",
+  "satellite": {
+    "file": "satellite.jpg",
+    "size_px": [
+      1008,
+      1008
+    ],
+    "width_m": 140,
+    "m_per_px": 0.138889,
+    "north_up": true
+  },
+  "views": [
+    {
+      "file": "ground.jpg",
+      "kind": "ground"
+    }
+  ],
+  "command": "python infer.py --weights weights/cross3r --sat examples/lucerne_chapel_bridge/satellite.jpg --sat-width-m 140 --ground examples/lucerne_chapel_bridge/ground.jpg --out outputs/lucerne_chapel_bridge",
+  "expected": "The ground camera should face the Water Tower. The predicted position is less reliable than the heading.",
+  "attribution": "ATTRIBUTION.md"
+}

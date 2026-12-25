@@ -1,0 +1,23 @@
+{
+  "name": "tokyo_shibuya",
+  "place": "Shibuya Crossing, Tokyo, Japan",
+  "satellite": {
+    "file": "satellite.jpg",
+    "size_px": [
+      1008,
+      1008
+    ],
+    "width_m": 140,
+    "m_per_px": 0.138889,
+    "north_up": true
+  },
+  "views": [
+    {
+      "file": "ground.jpg",
+      "kind": "ground"
+    }
+  ],
+  "command": "python infer.py --weights weights/cross3r --sat examples/tokyo_shibuya/satellite.jpg --sat-width-m 140 --ground examples/tokyo_shibuya/ground.jpg --out outputs/tokyo_shibuya",
+  "expected": "A dense city crossing with a large crowd in front of the camera; there is no single landmark in the photo to check the heading against.",
+  "attribution": "ATTRIBUTION.md"
+}
